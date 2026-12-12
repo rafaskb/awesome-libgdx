@@ -119,6 +119,7 @@ _Resources that can be used in libGDX code to boost the framework's capabilities
 - [noise4j](https://github.com/czyzby/noise4j) - Simple map generators based on various procedural content generation tutorials.
 - [Texture Packer GUI](https://github.com/crashinvaders/gdx-texture-packer-gui) - A simple way to pack and manage texture atlases for libGDX game framework.
 - [libGDX Plugin](https://github.com/BlueBoxWare/LibGDXPlugin) - A plugin for IntelliJ IDEA and Android Studio that adds a number of libGDX features and tools, such as color previews and additional inspections for common mistakes.
+- [Voxelient](https://github.com/archan0621/voxelient) - Renders chunked voxel worlds in libGDX, with terrain meshing, first-person controls and block selection.
 
 ## Tutorials
 
