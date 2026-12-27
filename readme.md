@@ -159,6 +159,7 @@ _Collection of free and high quality assets to get your game to the next level._
 - [Game-Icons.net](http://game-icons.net/) - Repository containing heaps of cool game related graphics.
 - [Jsfxr](https://chr15m.itch.io/jsfxr) - Quickly create unique sound effects by pressing a few buttons, excellent for prototyping.
 - [freesound.org](https://freesound.org/) - Huge collaborative database of audio snippets, samples, recordings, bleeps.
+- [Free Studio Packs (CC0)](https://github.com/haidood/free-studio-packs-cc0) - Public-domain CC0 audio pack with 50 MIDI clips, stereo WAV convolution impulse responses, and a 45-WAV drum kit for games with no signup or attribution required.
 
 
 ## Community
