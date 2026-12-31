@@ -67,6 +67,7 @@ _Resources that can be used in libGDX code to boost the framework's capabilities
 - [jbump](https://github.com/tommyettinger/jbump) - Easy to implement AABB collision detection useful for platformers and other simple 2D games.
 
 ### Services
+- [crela-license](https://github.com/crela-io/sdk/tree/main/packages/sdk-java) - Offline license check at startup for paid libGDX desktop games sold on the Crela marketplace.
 - [gdx-facebook](https://github.com/TomGrill/gdx-facebook) - Provides cross-platform support for Facebook Graph API.
 - [gdx-fireapp](https://github.com/mk-5/gdx-fireapp) - Cross-platform API for Firebase.
 - [gdx-firebase](https://github.com/TomGrill/gdx-firebase) - Cross-platform (only Desktop/Android) API for Firebase.
