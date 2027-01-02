@@ -110,6 +110,7 @@ _Resources that can be used in libGDX code to boost the framework's capabilities
 - [gdx-miniaudio](https://github.com/rednblackgames/gdx-miniaudio) - Advanced Cross Platform Audio Engine for libGDX based on MiniAudio.
 - [gdx-sfx](https://github.com/spookygames/gdx-sfx) - Some goodies for better sound effects in libGDX.
 - [gdx-pd](https://github.com/mgsx-dev/gdx-pd) - Pure Data extension for libGDX.
+- [kanti-tts-libgdx](https://github.com/kantiai/kanti-tts-libgdx) - Offline English text to speech for desktop games, with a mouth level for each frame.
 
 ### Others
 - [anim8-gdx](https://github.com/tommyettinger/anim8-gdx) - Allows saving (animated) GIFs and PNGs from sequences of Pixmaps, with configurable dithering if needed.
